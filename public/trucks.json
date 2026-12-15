@@ -1,0 +1,29 @@
+[
+  {
+    "id": "K1",
+    "name": "Kisteherautó",
+    "length_cm": 620,
+    "width_cm": 245,
+    "height_cm": 240,
+    "max_load_kg": 2000,
+    "cost_huf": 60000
+  },
+  {
+    "id": "K2",
+    "name": "Közepes teherautó",
+    "length_cm": 960,
+    "width_cm": 245,
+    "height_cm": 260,
+    "max_load_kg": 5000,
+    "cost_huf": 110000
+  },
+  {
+    "id": "K3",
+    "name": "Nyerges vontató",
+    "length_cm": 1360,
+    "width_cm": 245,
+    "height_cm": 270,
+    "max_load_kg": 9000,
+    "cost_huf": 160000
+  }
+]

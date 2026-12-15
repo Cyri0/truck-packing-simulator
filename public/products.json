@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "T1",
+    "name": "Hűtőszekrény – Kisméretű",
+    "length_cm": 58,
+    "width_cm": 60,
+    "height_cm": 85,
+    "weight_kg": 38,
+    "rotatable": false
+  },
+  {
+    "id": "T2",
+    "name": "Hűtőszekrény – Egyajtós",
+    "length_cm": 65,
+    "width_cm": 65,
+    "height_cm": 134,
+    "weight_kg": 52,
+    "rotatable": false
+  },
+  {
+    "id": "T3",
+    "name": "Hűtőszekrény – Kombinált",
+    "length_cm": 65,
+    "width_cm": 68,
+    "height_cm": 185,
+    "weight_kg": 74,
+    "rotatable": false
+  },
+  {
+    "id": "T4",
+    "name": "Hűtőszekrény – Side-by-side",
+    "length_cm": 75,
+    "width_cm": 74,
+    "height_cm": 177,
+    "weight_kg": 79,
+    "rotatable": false
+  },
+  {
+    "id": "T5",
+    "name": "Hűtőszekrény – Beépíthető",
+    "length_cm": 85,
+    "width_cm": 93,
+    "height_cm": 194,
+    "weight_kg": 98,
+    "rotatable": false
+  },
+  {
+    "id": "T6",
+    "name": "Mosógép – Keskeny",
+    "length_cm": 59,
+    "width_cm": 44,
+    "height_cm": 89,
+    "weight_kg": 53,
+    "rotatable": false
+  },
+  {
+    "id": "T7",
+    "name": "Mosógép – Elöltöltős",
+    "length_cm": 63,
+    "width_cm": 50,
+    "height_cm": 81,
+    "weight_kg": 61,
+    "rotatable": false
+  },
+  {
+    "id": "T8",
+    "name": "Mosógép – Felültöltős",
+    "length_cm": 59,
+    "width_cm": 53,
+    "height_cm": 86,
+    "weight_kg": 73,
+    "rotatable": false
+  },
+  {
+    "id": "T9",
+    "name": "Mosógép – Szárítós",
+    "length_cm": 69,
+    "width_cm": 59,
+    "height_cm": 89,
+    "weight_kg": 79,
+    "rotatable": false
+  },
+  {
+    "id": "T10",
+    "name": "Mosógép – Ipari",
+    "length_cm": 88,
+    "width_cm": 60,
+    "height_cm": 98,
+    "weight_kg": 89,
+    "rotatable": false
+  },
+  {
+    "id": "T11",
+    "name": "Szekrény – Gardrób",
+    "length_cm": 59,
+    "width_cm": 35,
+    "height_cm": 83,
+    "weight_kg": 25,
+    "rotatable": true
+  },
+  {
+    "id": "T12",
+    "name": "Szekrény – Tálaló",
+    "length_cm": 70,
+    "width_cm": 44,
+    "height_cm": 131,
+    "weight_kg": 50,
+    "rotatable": true
+  },
+  {
+    "id": "T13",
+    "name": "Szekrény – Cipős",
+    "length_cm": 76,
+    "width_cm": 51,
+    "height_cm": 187,
+    "weight_kg": 64,
+    "rotatable": true
+  },
+  {
+    "id": "T14",
+    "name": "Szekrény – Könyves",
+    "length_cm": 139,
+    "width_cm": 55,
+    "height_cm": 208,
+    "weight_kg": 102,
+    "rotatable": true
+  },
+  {
+    "id": "T15",
+    "name": "Szekrény – Fürdőszobai",
+    "length_cm": 203,
+    "width_cm": 65,
+    "height_cm": 219,
+    "weight_kg": 130,
+    "rotatable": true
+  },
+  {
+    "id": "T16",
+    "name": "Kanapé – Kétszemélyes",
+    "length_cm": 88,
+    "width_cm": 79,
+    "height_cm": 73,
+    "weight_kg": 30,
+    "rotatable": false
+  },
+  {
+    "id": "T17",
+    "name": "Kanapé – Háromszemélyes",
+    "length_cm": 138,
+    "width_cm": 88,
+    "height_cm": 77,
+    "weight_kg": 42,
+    "rotatable": false
+  },
+  {
+    "id": "T18",
+    "name": "Kanapé – Sarok",
+    "length_cm": 171,
+    "width_cm": 87,
+    "height_cm": 88,
+    "weight_kg": 66,
+    "rotatable": false
+  },
+  {
+    "id": "T19",
+    "name": "Kanapé – Fotel",
+    "length_cm": 240,
+    "width_cm": 123,
+    "height_cm": 87,
+    "weight_kg": 88,
+    "rotatable": false
+  },
+  {
+    "id": "T20",
+    "name": "Kanapé – Heverő",
+    "length_cm": 280,
+    "width_cm": 165,
+    "height_cm": 98,
+    "weight_kg": 111,
+    "rotatable": false
+  },
+  {
+    "id": "T21",
+    "name": "Ágykeret – Egyszemélyes",
+    "length_cm": 103,
+    "width_cm": 79,
+    "height_cm": 31,
+    "weight_kg": 18,
+    "rotatable": true
+  },
+  {
+    "id": "T22",
+    "name": "Ágykeret – Franciaágy",
+    "length_cm": 148,
+    "width_cm": 115,
+    "height_cm": 39,
+    "weight_kg": 38,
+    "rotatable": true
+  },
+  {
+    "id": "T23",
+    "name": "Ágykeret – Emeletes",
+    "length_cm": 199,
+    "width_cm": 145,
+    "height_cm": 50,
+    "weight_kg": 46,
+    "rotatable": true
+  },
+  {
+    "id": "T24",
+    "name": "Ágykeret – Gyerek",
+    "length_cm": 213,
+    "width_cm": 168,
+    "height_cm": 97,
+    "weight_kg": 75,
+    "rotatable": true
+  },
+  {
+    "id": "T25",
+    "name": "Ágykeret – Boxspring",
+    "length_cm": 219,
+    "width_cm": 190,
+    "height_cm": 143,
+    "weight_kg": 91,
+    "rotatable": true
+  },
+  {
+    "id": "T26",
+    "name": "Matrac – 90x200",
+    "length_cm": 67,
+    "width_cm": 62,
+    "height_cm": 12,
+    "weight_kg": 8,
+    "rotatable": true
+  },
+  {
+    "id": "T27",
+    "name": "Matrac – 140x200",
+    "length_cm": 120,
+    "width_cm": 76,
+    "height_cm": 17,
+    "weight_kg": 15,
+    "rotatable": true
+  },
+  {
+    "id": "T28",
+    "name": "Matrac – 160x200",
+    "length_cm": 163,
+    "width_cm": 91,
+    "height_cm": 23,
+    "weight_kg": 27,
+    "rotatable": true
+  },
+  {
+    "id": "T29",
+    "name": "Matrac – 180x200",
+    "length_cm": 184,
+    "width_cm": 130,
+    "height_cm": 25,
+    "weight_kg": 36,
+    "rotatable": true
+  },
+  {
+    "id": "T30",
+    "name": "Matrac – Gyerek",
+    "length_cm": 208,
+    "width_cm": 180,
+    "height_cm": 29,
+    "weight_kg": 47,
+    "rotatable": true
+  },
+  {
+    "id": "T31",
+    "name": "Asztal – Étkező",
+    "length_cm": 62,
+    "width_cm": 52,
+    "height_cm": 44,
+    "weight_kg": 15,
+    "rotatable": true
+  },
+  {
+    "id": "T32",
+    "name": "Asztal – Dohányzó",
+    "length_cm": 90,
+    "width_cm": 63,
+    "height_cm": 57,
+    "weight_kg": 23,
+    "rotatable": true
+  },
+  {
+    "id": "T33",
+    "name": "Asztal – Íróasztal",
+    "length_cm": 115,
+    "width_cm": 79,
+    "height_cm": 74,
+    "weight_kg": 37,
+    "rotatable": true
+  },
+  {
+    "id": "T34",
+    "name": "Asztal – Kerti",
+    "length_cm": 162,
+    "width_cm": 90,
+    "height_cm": 78,
+    "weight_kg": 52,
+    "rotatable": true
+  },
+  {
+    "id": "T35",
+    "name": "Asztal – Tárgyaló",
+    "length_cm": 220,
+    "width_cm": 100,
+    "height_cm": 79,
+    "weight_kg": 65,
+    "rotatable": true
+  },
+  {
+    "id": "T36",
+    "name": "Szék – Étkező",
+    "length_cm": 39,
+    "width_cm": 40,
+    "height_cm": 80,
+    "weight_kg": 4,
+    "rotatable": true
+  },
+  {
+    "id": "T37",
+    "name": "Szék – Étkező",
+    "length_cm": 39,
+    "width_cm": 40,
+    "height_cm": 80,
+    "weight_kg": 4,
+    "rotatable": true
+  },
+  {
+    "id": "T38",
+    "name": "Szék – Étkező",
+    "length_cm": 39,
+    "width_cm": 40,
+    "height_cm": 80,
+    "weight_kg": 4,
+    "rotatable": true
+  },
+  {
+    "id": "T39",
+    "name": "Szék – Irodai",
+    "length_cm": 43,
+    "width_cm": 46,
+    "height_cm": 85,
+    "weight_kg": 7,
+    "rotatable": true
+  },
+  {
+    "id": "T40",
+    "name": "Szék – Kerti",
+    "length_cm": 51,
+    "width_cm": 54,
+    "height_cm": 91,
+    "weight_kg": 9,
+    "rotatable": true
+  },
+  {
+    "id": "T41",
+    "name": "Szék – Kerti",
+    "length_cm": 51,
+    "width_cm": 54,
+    "height_cm": 91,
+    "weight_kg": 9,
+    "rotatable": true
+  },
+  {
+    "id": "T42",
+    "name": "Szék – Bárszék",
+    "length_cm": 56,
+    "width_cm": 60,
+    "height_cm": 112,
+    "weight_kg": 11,
+    "rotatable": true
+  },
+  {
+    "id": "T43",
+    "name": "Szék – Bárszék",
+    "length_cm": 56,
+    "width_cm": 60,
+    "height_cm": 112,
+    "weight_kg": 11,
+    "rotatable": true
+  },
+  {
+    "id": "T44",
+    "name": "Szék – Gamer",
+    "length_cm": 63,
+    "width_cm": 67,
+    "height_cm": 125,
+    "weight_kg": 15,
+    "rotatable": true
+  },
+  {
+    "id": "T45",
+    "name": "Szék – Gamer",
+    "length_cm": 63,
+    "width_cm": 67,
+    "height_cm": 125,
+    "weight_kg": 15,
+    "rotatable": true
+  },
+  {
+    "id": "T46",
+    "name": "Szék – Gamer",
+    "length_cm": 63,
+    "width_cm": 67,
+    "height_cm": 125,
+    "weight_kg": 15,
+    "rotatable": true
+  },
+  {
+    "id": "T47",
+    "name": "Televízió – 32 colos",
+    "length_cm": 78,
+    "width_cm": 8,
+    "height_cm": 45,
+    "weight_kg": 5,
+    "rotatable": false
+  },
+  {
+    "id": "T48",
+    "name": "Televízió – 43 colos",
+    "length_cm": 86,
+    "width_cm": 10,
+    "height_cm": 53,
+    "weight_kg": 10,
+    "rotatable": false
+  },
+  {
+    "id": "T49",
+    "name": "Televízió – 55 colos",
+    "length_cm": 98,
+    "width_cm": 12,
+    "height_cm": 65,
+    "weight_kg": 15,
+    "rotatable": false
+  },
+  {
+    "id": "T50",
+    "name": "Televízió – 65 colos",
+    "length_cm": 139,
+    "width_cm": 16,
+    "height_cm": 80,
+    "weight_kg": 30,
+    "rotatable": false
+  },
+  {
+    "id": "T51",
+    "name": "Televízió – 65 colos",
+    "length_cm": 139,
+    "width_cm": 16,
+    "height_cm": 80,
+    "weight_kg": 30,
+    "rotatable": false
+  },
+  {
+    "id": "T52",
+    "name": "Televízió – 75 colos",
+    "length_cm": 172,
+    "width_cm": 18,
+    "height_cm": 103,
+    "weight_kg": 43,
+    "rotatable": false
+  },
+  {
+    "id": "T53",
+    "name": "Kartondoboz – Kicsi",
+    "length_cm": 31,
+    "width_cm": 25,
+    "height_cm": 14,
+    "weight_kg": 2,
+    "rotatable": true
+  },
+  {
+    "id": "T54",
+    "name": "Kartondoboz – Kicsi",
+    "length_cm": 31,
+    "width_cm": 25,
+    "height_cm": 14,
+    "weight_kg": 2,
+    "rotatable": true
+  },
+  {
+    "id": "T55",
+    "name": "Kartondoboz – Kicsi",
+    "length_cm": 31,
+    "width_cm": 25,
+    "height_cm": 14,
+    "weight_kg": 2,
+    "rotatable": true
+  },
+  {
+    "id": "T56",
+    "name": "Kartondoboz – Kicsi",
+    "length_cm": 31,
+    "width_cm": 25,
+    "height_cm": 14,
+    "weight_kg": 2,
+    "rotatable": true
+  },
+  {
+    "id": "T57",
+    "name": "Kartondoboz – Kicsi",
+    "length_cm": 31,
+    "width_cm": 25,
+    "height_cm": 14,
+    "weight_kg": 2,
+    "rotatable": true
+  },
+  {
+    "id": "T58",
+    "name": "Kartondoboz – Közepes",
+    "length_cm": 41,
+    "width_cm": 32,
+    "height_cm": 25,
+    "weight_kg": 6,
+    "rotatable": true
+  },
+  {
+    "id": "T59",
+    "name": "Kartondoboz – Közepes",
+    "length_cm": 41,
+    "width_cm": 32,
+    "height_cm": 25,
+    "weight_kg": 6,
+    "rotatable": true
+  },
+  {
+    "id": "T60",
+    "name": "Kartondoboz – Közepes",
+    "length_cm": 41,
+    "width_cm": 32,
+    "height_cm": 25,
+    "weight_kg": 6,
+    "rotatable": true
+  },
+  {
+    "id": "T61",
+    "name": "Kartondoboz – Közepes",
+    "length_cm": 41,
+    "width_cm": 32,
+    "height_cm": 25,
+    "weight_kg": 6,
+    "rotatable": true
+  },
+  {
+    "id": "T62",
+    "name": "Kartondoboz – Közepes",
+    "length_cm": 41,
+    "width_cm": 32,
+    "height_cm": 25,
+    "weight_kg": 6,
+    "rotatable": true
+  },
+  {
+    "id": "T63",
+    "name": "Kartondoboz – Nagy",
+    "length_cm": 50,
+    "width_cm": 39,
+    "height_cm": 34,
+    "weight_kg": 10,
+    "rotatable": true
+  },
+  {
+    "id": "T64",
+    "name": "Kartondoboz – Nagy",
+    "length_cm": 50,
+    "width_cm": 39,
+    "height_cm": 34,
+    "weight_kg": 10,
+    "rotatable": true
+  },
+  {
+    "id": "T65",
+    "name": "Kartondoboz – Nagy",
+    "length_cm": 50,
+    "width_cm": 39,
+    "height_cm": 34,
+    "weight_kg": 10,
+    "rotatable": true
+  },
+  {
+    "id": "T66",
+    "name": "Kartondoboz – Nagy",
+    "length_cm": 50,
+    "width_cm": 39,
+    "height_cm": 34,
+    "weight_kg": 10,
+    "rotatable": true
+  },
+  {
+    "id": "T67",
+    "name": "Kartondoboz – Extra nagy",
+    "length_cm": 63,
+    "width_cm": 51,
+    "height_cm": 46,
+    "weight_kg": 17,
+    "rotatable": true
+  },
+  {
+    "id": "T68",
+    "name": "Kartondoboz – Extra nagy",
+    "length_cm": 63,
+    "width_cm": 51,
+    "height_cm": 46,
+    "weight_kg": 17,
+    "rotatable": true
+  },
+  {
+    "id": "T69",
+    "name": "Kartondoboz – Lapos",
+    "length_cm": 81,
+    "width_cm": 62,
+    "height_cm": 61,
+    "weight_kg": 23,
+    "rotatable": true
+  },
+  {
+    "id": "T70",
+    "name": "Kartondoboz – Lapos",
+    "length_cm": 81,
+    "width_cm": 62,
+    "height_cm": 61,
+    "weight_kg": 23,
+    "rotatable": true
+  },
+  {
+    "id": "T71",
+    "name": "Kartondoboz – Lapos",
+    "length_cm": 81,
+    "width_cm": 62,
+    "height_cm": 61,
+    "weight_kg": 23,
+    "rotatable": true
+  },
+  {
+    "id": "T72",
+    "name": "Kartondoboz – Lapos",
+    "length_cm": 81,
+    "width_cm": 62,
+    "height_cm": 61,
+    "weight_kg": 23,
+    "rotatable": true
+  },
+  {
+    "id": "T73",
+    "name": "Kartondoboz – Lapos",
+    "length_cm": 81,
+    "width_cm": 62,
+    "height_cm": 61,
+    "weight_kg": 23,
+    "rotatable": true
+  },
+  {
+    "id": "T74",
+    "name": "Raklapos áru – Italos",
+    "length_cm": 77,
+    "width_cm": 79,
+    "height_cm": 81,
+    "weight_kg": 228,
+    "rotatable": false
+  },
+  {
+    "id": "T75",
+    "name": "Raklapos áru – Konzerv",
+    "length_cm": 87,
+    "width_cm": 88,
+    "height_cm": 90,
+    "weight_kg": 376,
+    "rotatable": false
+  },
+  {
+    "id": "T76",
+    "name": "Raklapos áru – Tisztítószer",
+    "length_cm": 98,
+    "width_cm": 105,
+    "height_cm": 105,
+    "weight_kg": 426,
+    "rotatable": false
+  },
+  {
+    "id": "T77",
+    "name": "Raklapos áru – Papír",
+    "length_cm": 106,
+    "width_cm": 112,
+    "height_cm": 126,
+    "weight_kg": 625,
+    "rotatable": false
+  },
+  {
+    "id": "T78",
+    "name": "Raklapos áru – Festék",
+    "length_cm": 118,
+    "width_cm": 119,
+    "height_cm": 142,
+    "weight_kg": 730,
+    "rotatable": false
+  },
+  {
+    "id": "T79",
+    "name": "Gumiabroncs-köteg – Személyautó",
+    "length_cm": 63,
+    "width_cm": 59,
+    "height_cm": 39,
+    "weight_kg": 30,
+    "rotatable": true
+  },
+  {
+    "id": "T80",
+    "name": "Gumiabroncs-köteg – Kisteher",
+    "length_cm": 66,
+    "width_cm": 67,
+    "height_cm": 61,
+    "weight_kg": 60,
+    "rotatable": true
+  },
+  {
+    "id": "T81",
+    "name": "Gumiabroncs-köteg – Téli",
+    "length_cm": 69,
+    "width_cm": 72,
+    "height_cm": 76,
+    "weight_kg": 83,
+    "rotatable": true
+  },
+  {
+    "id": "T82",
+    "name": "Gumiabroncs-köteg – Nyári",
+    "length_cm": 93,
+    "width_cm": 93,
+    "height_cm": 107,
+    "weight_kg": 174,
+    "rotatable": true
+  },
+  {
+    "id": "T83",
+    "name": "Gumiabroncs-köteg – Traktor",
+    "length_cm": 118,
+    "width_cm": 119,
+    "height_cm": 131,
+    "weight_kg": 226,
+    "rotatable": true
+  },
+  {
+    "id": "T84",
+    "name": "Kerékpár – Városi",
+    "length_cm": 107,
+    "width_cm": 14,
+    "height_cm": 58,
+    "weight_kg": 7,
+    "rotatable": true
+  },
+  {
+    "id": "T85",
+    "name": "Kerékpár – Hegyi",
+    "length_cm": 137,
+    "width_cm": 18,
+    "height_cm": 76,
+    "weight_kg": 12,
+    "rotatable": true
+  },
+  {
+    "id": "T86",
+    "name": "Kerékpár – Hegyi",
+    "length_cm": 137,
+    "width_cm": 18,
+    "height_cm": 76,
+    "weight_kg": 12,
+    "rotatable": true
+  },
+  {
+    "id": "T87",
+    "name": "Kerékpár – Országúti",
+    "length_cm": 172,
+    "width_cm": 22,
+    "height_cm": 96,
+    "weight_kg": 15,
+    "rotatable": true
+  },
+  {
+    "id": "T88",
+    "name": "Kerékpár – Elektromos",
+    "length_cm": 178,
+    "width_cm": 43,
+    "height_cm": 102,
+    "weight_kg": 20,
+    "rotatable": true
+  },
+  {
+    "id": "T89",
+    "name": "Kerékpár – Elektromos",
+    "length_cm": 178,
+    "width_cm": 43,
+    "height_cm": 102,
+    "weight_kg": 20,
+    "rotatable": true
+  },
+  {
+    "id": "T90",
+    "name": "Kerékpár – Gyerek",
+    "length_cm": 181,
+    "width_cm": 66,
+    "height_cm": 110,
+    "weight_kg": 28,
+    "rotatable": true
+  },
+  {
+    "id": "T91",
+    "name": "Hűtőláda – Fagyasztóláda kicsi",
+    "length_cm": 62,
+    "width_cm": 49,
+    "height_cm": 76,
+    "weight_kg": 35,
+    "rotatable": false
+  },
+  {
+    "id": "T92",
+    "name": "Hűtőláda – Fagyasztóláda nagy",
+    "length_cm": 78,
+    "width_cm": 56,
+    "height_cm": 86,
+    "weight_kg": 51,
+    "rotatable": false
+  },
+  {
+    "id": "T93",
+    "name": "Hűtőláda – Vitrin",
+    "length_cm": 101,
+    "width_cm": 66,
+    "height_cm": 89,
+    "weight_kg": 65,
+    "rotatable": false
+  },
+  {
+    "id": "T94",
+    "name": "Hűtőláda – Italhűtő",
+    "length_cm": 138,
+    "width_cm": 73,
+    "height_cm": 120,
+    "weight_kg": 84,
+    "rotatable": false
+  },
+  {
+    "id": "T95",
+    "name": "Hűtőláda – Pult",
+    "length_cm": 182,
+    "width_cm": 78,
+    "height_cm": 143,
+    "weight_kg": 113,
+    "rotatable": false
+  },
+  {
+    "id": "T96",
+    "name": "Gép – Fűnyíró",
+    "length_cm": 52,
+    "width_cm": 42,
+    "height_cm": 42,
+    "weight_kg": 24,
+    "rotatable": false
+  },
+  {
+    "id": "T97",
+    "name": "Gép – Aggregátor",
+    "length_cm": 68,
+    "width_cm": 49,
+    "height_cm": 57,
+    "weight_kg": 41,
+    "rotatable": false
+  },
+  {
+    "id": "T98",
+    "name": "Gép – Kompresszor",
+    "length_cm": 79,
+    "width_cm": 60,
+    "height_cm": 70,
+    "weight_kg": 64,
+    "rotatable": false
+  },
+  {
+    "id": "T99",
+    "name": "Gép – Betonkeverő",
+    "length_cm": 107,
+    "width_cm": 69,
+    "height_cm": 82,
+    "weight_kg": 103,
+    "rotatable": false
+  },
+  {
+    "id": "T100",
+    "name": "Gép – Fűrészgép",
+    "length_cm": 135,
+    "width_cm": 84,
+    "height_cm": 103,
+    "weight_kg": 160,
+    "rotatable": false
+  },
+  {
+    "id": "T101",
+    "name": "Csőköteg – PVC",
+    "length_cm": 198,
+    "width_cm": 14,
+    "height_cm": 15,
+    "weight_kg": 19,
+    "rotatable": true
+  },
+  {
+    "id": "T102",
+    "name": "Csőköteg – Acél",
+    "length_cm": 256,
+    "width_cm": 19,
+    "height_cm": 20,
+    "weight_kg": 44,
+    "rotatable": true
+  },
+  {
+    "id": "T103",
+    "name": "Csőköteg – Réz",
+    "length_cm": 301,
+    "width_cm": 26,
+    "height_cm": 25,
+    "weight_kg": 58,
+    "rotatable": true
+  },
+  {
+    "id": "T104",
+    "name": "Csőköteg – Kémény",
+    "length_cm": 470,
+    "width_cm": 32,
+    "height_cm": 34,
+    "weight_kg": 120,
+    "rotatable": true
+  },
+  {
+    "id": "T105",
+    "name": "Csőköteg – Csatorna",
+    "length_cm": 628,
+    "width_cm": 38,
+    "height_cm": 39,
+    "weight_kg": 176,
+    "rotatable": true
+  },
+  {
+    "id": "T106",
+    "name": "Ajtó – Beltéri",
+    "length_cm": 195,
+    "width_cm": 3,
+    "height_cm": 71,
+    "weight_kg": 13,
+    "rotatable": true
+  },
+  {
+    "id": "T107",
+    "name": "Ajtó – Bejárati",
+    "length_cm": 211,
+    "width_cm": 5,
+    "height_cm": 81,
+    "weight_kg": 22,
+    "rotatable": true
+  },
+  {
+    "id": "T108",
+    "name": "Ajtó – Tolóajtó",
+    "length_cm": 199,
+    "width_cm": 8,
+    "height_cm": 90,
+    "weight_kg": 36,
+    "rotatable": true
+  },
+  {
+    "id": "T109",
+    "name": "Ajtó – Tűzgátló",
+    "length_cm": 232,
+    "width_cm": 10,
+    "height_cm": 177,
+    "weight_kg": 82,
+    "rotatable": true
+  },
+  {
+    "id": "T110",
+    "name": "Ajtó – Garázskapu",
+    "length_cm": 232,
+    "width_cm": 12,
+    "height_cm": 242,
+    "weight_kg": 121,
+    "rotatable": true
+  },
+  {
+    "id": "T111",
+    "name": "Ablak – Egyszárnyú",
+    "length_cm": 57,
+    "width_cm": 8,
+    "height_cm": 61,
+    "weight_kg": 10,
+    "rotatable": false
+  },
+  {
+    "id": "T112",
+    "name": "Ablak – Kétszárnyú",
+    "length_cm": 83,
+    "width_cm": 10,
+    "height_cm": 88,
+    "weight_kg": 20,
+    "rotatable": false
+  },
+  {
+    "id": "T113",
+    "name": "Ablak – Tetőtéri",
+    "length_cm": 101,
+    "width_cm": 12,
+    "height_cm": 126,
+    "weight_kg": 30,
+    "rotatable": false
+  },
+  {
+    "id": "T114",
+    "name": "Ablak – Erkélyajtó",
+    "length_cm": 158,
+    "width_cm": 14,
+    "height_cm": 178,
+    "weight_kg": 48,
+    "rotatable": false
+  },
+  {
+    "id": "T115",
+    "name": "Ablak – Üvegfal",
+    "length_cm": 212,
+    "width_cm": 15,
+    "height_cm": 238,
+    "weight_kg": 73,
+    "rotatable": false
+  },
+  {
+    "id": "T116",
+    "name": "Hangszóró és audio – Álló hangfal",
+    "length_cm": 31,
+    "width_cm": 30,
+    "height_cm": 57,
+    "weight_kg": 9,
+    "rotatable": false
+  },
+  {
+    "id": "T117",
+    "name": "Hangszóró és audio – Mélyláda",
+    "length_cm": 37,
+    "width_cm": 34,
+    "height_cm": 77,
+    "weight_kg": 16,
+    "rotatable": false
+  },
+  {
+    "id": "T118",
+    "name": "Hangszóró és audio – Erősítő",
+    "length_cm": 45,
+    "width_cm": 40,
+    "height_cm": 88,
+    "weight_kg": 27,
+    "rotatable": false
+  },
+  {
+    "id": "T119",
+    "name": "Hangszóró és audio – Zongora (digitális)",
+    "length_cm": 96,
+    "width_cm": 50,
+    "height_cm": 106,
+    "weight_kg": 56,
+    "rotatable": false
+  },
+  {
+    "id": "T120",
+    "name": "Hangszóró és audio – Dobfelszerelés",
+    "length_cm": 145,
+    "width_cm": 63,
+    "height_cm": 133,
+    "weight_kg": 78,
+    "rotatable": false
+  },
+  {
+    "id": "T121",
+    "name": "Kerti szerszámtároló – Fém",
+    "length_cm": 82,
+    "width_cm": 49,
+    "height_cm": 68,
+    "weight_kg": 21,
+    "rotatable": true
+  },
+  {
+    "id": "T122",
+    "name": "Kerti szerszámtároló – Műanyag",
+    "length_cm": 99,
+    "width_cm": 59,
+    "height_cm": 87,
+    "weight_kg": 31,
+    "rotatable": true
+  },
+  {
+    "id": "T123",
+    "name": "Kerti szerszámtároló – Fa",
+    "length_cm": 117,
+    "width_cm": 70,
+    "height_cm": 107,
+    "weight_kg": 43,
+    "rotatable": true
+  },
+  {
+    "id": "T124",
+    "name": "Kerti szerszámtároló – Kompozit",
+    "length_cm": 151,
+    "width_cm": 82,
+    "height_cm": 147,
+    "weight_kg": 67,
+    "rotatable": true
+  },
+  {
+    "id": "T125",
+    "name": "Kerti szerszámtároló – Mini",
+    "length_cm": 178,
+    "width_cm": 100,
+    "height_cm": 187,
+    "weight_kg": 88,
+    "rotatable": true
+  }
+]
